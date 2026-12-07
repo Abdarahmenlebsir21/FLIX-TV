@@ -1,0 +1,10 @@
+{
+  "ads": [
+    {
+      "click": "",
+      "video": "https://pub-43466db9d67a437586424ac3d2390002.r2.dev/ads/ad1.mp4"
+    }
+  ],
+  "enabled": false,
+  "skipAfterSec": 5
+}
