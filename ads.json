@@ -5,6 +5,6 @@
       "video": "https://pub-43466db9d67a437586424ac3d2390002.r2.dev/mixkit-center-of-the-street-in-times-square-4443-hd-ready.mp4"
     }
   ],
-  "enabled": true,
+  "enabled": false,
   "skipAfterSec": 7
 }
