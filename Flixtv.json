@@ -1,16 +1,23 @@
 {
-  "apkUrl": "https://github.com/Abdarahmenlebsir21/FLIX-TV/releases/download/v/FLIX_1.1.4.apk",
+  "apkUrl": "https://github.com/Abdarahmenlebsir21/FLIX-TV/releases/download/v/FLIX_1.3.4.apk",
   "description": "تحديث جديد لتطبيق FLIX مع واجهة محسّنة وأداء أسرع وإصلاحات مهمة.",
   "features": [
-    "واجهة محسّنة وأداء أسرع",
-    "إصلاح مشاكل التشغيل وتحسين جودة البث",
-    "دعم إضافي للمحتوى العربي"
+    "صور حلقات حقيقية تظهر أسرع",
+    "صور الحلقات تعمل حتى مع إنترنت ضعيف",
+    "طاقم العمل الحقيقي لكل مسلسل وفيلم",
+    "وصف كل عمل من المكتبة مباشرة",
+    "قلب لكل حلقة وقسم حلقات أعجبتني",
+    "حلقات بروفايل متحركة جديدة",
+    "ثيمات متحركة لاسم المستخدم",
+    "تأثيرات خلفية بطاقة البروفايل",
+    "صفحة تخصيص حساب واحدة بكل شيء",
+    "جولة تعليمية احترافية مع احتفال عند إكمالها"
   ],
-  "mandatory": false,
+  "mandatory": true,
   "playerUrl": "https://github.com/Abdarahmenlebsir21/FLIX-TV/releases/download/v/FLIX.Player_12.145.apk",
   "playerVersionCode": 25,
   "sha256": "8da0b0253fd70c27b4790a5bf98afd32baf0c6d9420038f786d5dfa7e79d99e6",
-  "title": "تحديث FLIX 1.1.4",
+  "title": "تحديث FLIX 1.3.4",
   "versionCode": 4,
-  "versionName": "1.1.4"
+  "versionName": "1.3.4"
 }
